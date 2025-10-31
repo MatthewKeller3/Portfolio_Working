@@ -1,0 +1,19 @@
+# OS Files
+.DS_Store
+.DS_StoreZone.Identifier
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
